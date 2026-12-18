@@ -2,3 +2,4 @@ node_modules
 
 # Personal Claude Code settings
 .claude/settings.local.json
+GLOSSARY.md
