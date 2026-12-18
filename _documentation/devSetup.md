@@ -20,9 +20,9 @@
    - [Mac/Linux Install](https://github.com/nvm-sh/nvm/releases/latest)
 
 3. Once NVM is installed, open `command prompt`
-4. Run `nvm install 24`
-5. Run `nvm use 24`
-6. Your machine is now setup to run Node 24!
+4. Run `nvm install 26`
+5. Run `nvm use 26`
+6. Your machine is now setup to run Node 26!
 
 ## WPILib with VS Code
 
